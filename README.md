@@ -57,7 +57,3 @@ All attendance data stays on the device where you enter it. Nothing is transmitt
 
 **Tanvir Hossain **  
 GitHub: [@tanvirhossainsamrat-dotcom](https://github.com/tanvirhossainsamrat-dotcom)
-
-## License
-
-Add a `LICENSE` file (such as MIT) if you plan to allow reuse or contributions.
