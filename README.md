@@ -53,7 +53,7 @@ All attendance data stays on the device where you enter it. Nothing is transmitt
 - Date-range filtering and summary rate columns in exports
 - Optional `.xlsx` workbook export
 
-## Author
+## 👤 Author
 
-**Tanvir Hossain **  
-GitHub: [@tanvirhossainsamrat-dotcom](https://github.com/tanvirhossainsamrat-dotcom)
+**Tanvir Hossain Samrat**  
+- GitHub: [@tanvirhossainsamrat-dotcom](https://github.com/tanvirhossainsamrat-dotcom)
